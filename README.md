@@ -34,6 +34,7 @@ HW5 第七題以 `int deck[4][13]` 的二維陣列記錄每個花色與牌面的
 
 ## GitHub 儲存庫
 
-儲存庫發布後會在此放上公開連結與實際頁面截圖。
+公開儲存庫：[gujiu502-arch/Homework-HW6](https://github.com/gujiu502-arch/Homework-HW6)。
 
 ![GitHub 公開儲存庫](images/GitHub.png)
+
